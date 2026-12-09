@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Archivos compilados
+dist/
+build/
+*.js
+*.js.map
+
+# TypeScript
+*.tsbuildinfo
+
+# Variables de entorno
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
