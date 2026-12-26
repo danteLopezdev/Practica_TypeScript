@@ -19,9 +19,9 @@ function arrayVacioError (mensaje : string) : never{
     throw new Error(mensaje);
 }
 
-const obtenerUltimo = <T>(lista : T[]) : T =>{
+const obtenerUltimo = <T>(lista : any[]) : any =>{
     if(lista.length === 0){
-        arrayVacioError("El array esta vacio , no se puede hacer la operacion");
+        return arrayVacioError("El array esta vacio , no se puede hacer la operacion");
     }
     const ultimo : T = lista[lista.length -1];
     return ultimo;
