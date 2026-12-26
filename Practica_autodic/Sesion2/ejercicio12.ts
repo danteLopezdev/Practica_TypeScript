@@ -6,5 +6,3 @@ const filtrarPorCampo = <T , K extends keyof T> (lista : T[] , campo : K , valor
     
 }
 
-console.log(filtrarPorCampo(cursos, "creditos", 4));
-console.log(filtrarPorCampo(estudiantes, "ciclo", 4));
