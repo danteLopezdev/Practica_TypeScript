@@ -1,5 +1,5 @@
-import {Curso} from "./ejercicio1.ts";
-import {Estudiante} from "./ejercicio2.ts";
+import type {Curso} from "./ejercicio1.ts";
+import type {Estudiante} from "./ejercicio2.ts";
 
 const mate: Curso = { nombre: "Matematica III", creditos: 4, nota: 15 };
 const esta: Curso = { nombre: "Estadistica", creditos: 3, nota: 12 };
@@ -26,8 +26,4 @@ const obtenerUltimo = <T>(lista : any[]) : any =>{
     const ultimo : T = lista[lista.length -1];
     return ultimo;
 }
-
-console.log(obtenerUltimo<Curso>(cursos));
-console.log(obtenerUltimo<Estudiante>(estudiantes));
-console.log(obtenerUltimo([1, 2, 3]));
 
