@@ -17,7 +17,7 @@ const calcularCarrito = (descuento : number, ...productos: Array<producto>) => {
         };
     }
 
-    let descuentoAplicado : number = subtotal * descuento;
+    let descuentoAplicado : number = subtotal * descuento / 100;
 
     let total = subtotal - descuentoAplicado;
 
@@ -25,7 +25,7 @@ const calcularCarrito = (descuento : number, ...productos: Array<producto>) => {
         subtotal,
         descuentoAplicado,
         total,
-        productoMasCaro
+        productoMasCaro : productoMasCaro.nombre
     };
 
 };
