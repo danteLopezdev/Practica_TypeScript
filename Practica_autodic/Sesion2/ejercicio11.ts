@@ -7,9 +7,9 @@ const logica: Curso = { nombre: "Logica Digital", creditos: 3, nota: 18 };
 const bd: Curso = { nombre: "Diseño de BD", creditos: 4 };
 const progra: Curso = { nombre: "Programacion II", creditos: 3, nota: 19 };
 const io: Curso = { nombre: "Inv. Operaciones", creditos: 4, nota: 17 };
-const cursos: Curso[] = [mate, esta, logica, bd];
+export const cursos: Curso[] = [mate, esta, logica, bd];
 
-const estudiantes: Estudiante[] = [
+export const estudiantes: Estudiante[] = [
   { nombre: "Dante", edad: 18, ciclo: 4, cursos: [mate, esta, logica, bd] },
   { nombre: "Ana", edad: 19, ciclo: 4, cursos: [progra, io] },
   { nombre: "Luis", edad: 18, ciclo: 3, cursos: [bd] },
