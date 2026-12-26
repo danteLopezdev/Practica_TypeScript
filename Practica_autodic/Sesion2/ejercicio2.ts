@@ -1,4 +1,6 @@
-import {Curso, curso1 , curso2, curso3, curso4, curso5, curso6, curso7} from "./ejercicio1.ts";
+import {Curso} from "./ejercicio1.ts";
+import {curso1 , curso2, curso3, curso4, curso5, curso6, curso7} from "./ejercicio1.ts";
+
 
 interface Persona {
     nombre : string,
