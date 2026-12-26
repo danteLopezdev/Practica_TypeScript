@@ -1,24 +1,26 @@
-interface item{
-    precio: number,
+interface Item {
+    precio: number;
     cantidad : number
-};
+}
 
 interface Pedido {
-    cliente : string,
-    items : Array<item>
-};
+    cliente : string;
+    items : Array<Item>
+}
 
-interface factura {
-    cliente : string,
-    total : number,
+interface Factura {
+    cliente : string;
+    total : number;
     envioGratis : boolean
+}
+
+function calcularTotal (items: Array<Item>): number {
+    return items.reduce((suma,b) => suma + b.precio * b.cantidad,0);
 };
 
-function procesarPedido(pedido: Pedido): factura {
-    let total = 0;
-    for (let i = 0; i < pedido.items.length; i++) {
-        total += pedido.items[i].precio * pedido.items[i].cantidad;
-    }
+function procesarPedido(pedido: Pedido): Factura {
+    let total = calcularTotal(pedido.items)
+
     return {
         cliente: pedido.cliente,
         total: total,
