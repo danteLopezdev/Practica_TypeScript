@@ -10,22 +10,18 @@ function error(mensaje : string) : never {
 };
 
 function describir(e: EstadoCurso) : string {
-    let descripcion :string;
     switch (e.estado){
-        case "aprobado":
-            descripcion = "Aprobo satisfactioramente el curso, que tenga unas buenas vacaciones";
-            break;
+        case "aprobado" :
+            return `Aprobado con ${e.nota}`;
         case "desaprobado":
-            descripcion = "Sigase esforzandose, no hay tiempo perdido";
-            break;
+            return `Desaprobado, faltan ${e.puntosFaltantes} puntos`;
         case "pendiente":
-            descripcion = "Aun las notas no estan cargadas";
-            break;
-        default:
-            error("Caso invalido");
-            break;
+            return "Aun no hay nota cargada";
+        default : {
+            const imposible : never = e;
+            return error(`Caso inválido: ${JSON.stringify(imposible)}`);
+        }
     }
-    return descripcion;
 }
 
 const evaluarCurso = (curso:Curso) : EstadoCurso =>{
