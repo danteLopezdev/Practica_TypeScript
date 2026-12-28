@@ -12,9 +12,3 @@ function esCursoV2(v: unknown): v is Curso {
 }
 const dato: unknown = null;
 if (esCursoV2(dato)) console.log(dato.nombre.toUpperCase());
-
-// ───── 3. Estudiante o Docente ─────
-function presentar(p: Estudiante | Docente): string {
-  if ("ciclo" in p) return `${p.nombre} cursa el ciclo ${p.ciclo}`;
-  return `${p.nombre} enseña ${p.especialidad}`;
-}
